@@ -1,0 +1,5 @@
+build/
+*.wav
+.DS_Store
+._*
+.commandcode/

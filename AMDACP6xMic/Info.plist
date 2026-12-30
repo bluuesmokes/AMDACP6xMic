@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>AMDACP6xMic</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.mendocinomic.AMDACP6xMic</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>AMDACP6xMic</string>
+	<key>CFBundlePackageType</key>
+	<string>KEXT</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>0.1.0</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>AMD ACP6x DMIC driver for macOS. Includes IOAudioFamily 740.1 (Apple, APSL 2.0).</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>AMDACP6xAudioDevice</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.mendocinomic.AMDACP6xMic</string>
+			<key>IOClass</key>
+			<string>AMDACP6xAudioDevice</string>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+			<key>IOPCIMatch</key>
+			<string>0x15e21022</string>
+			<key>IOPCIClassMatch</key>
+			<string>0x04800000</string>
+			<key>IOProbeScore</key>
+			<integer>2000</integer>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.iokit.IOPCIFamily</key>
+		<string>1.0.0b1</string>
+		<key>com.apple.kpi.bsd</key>
+		<string>12.0.0</string>
+		<key>com.apple.kpi.iokit</key>
+		<string>12.0.0</string>
+		<key>com.apple.kpi.libkern</key>
+		<string>12.0.0</string>
+		<key>com.apple.kpi.mach</key>
+		<string>12.0.0</string>
+	</dict>
+</dict>
+</plist>

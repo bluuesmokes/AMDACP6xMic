@@ -1,0 +1,3 @@
+[submodule "IOAudioFamily"]
+	path = IOAudioFamily
+	url = https://github.com/apple-oss-distributions/IOAudioFamily.git
