@@ -39,9 +39,11 @@ Build/test artifacts (`build/`, `*.wav`) are git-ignored.
 
 ## Install (OpenCore)
 
-Back up your EFI first.
+Download the latest `AMDACP6xMic-*.zip` from
+[Releases](https://github.com/bluuesmokes/AMDACP6xMic/releases), or build it
+from source. Back up your EFI first.
 
-1. Copy `build/AMDACP6xMic.kext` to `EFI/OC/Kexts/`.
+1. Unzip and copy `AMDACP6xMic.kext` to `EFI/OC/Kexts/`.
 2. Add the entry in `tools/oc-snippet.plist` to `config.plist` → `Kernel` → `Add`.
 3. Reboot. No `csr-active-config` change is needed.
 
